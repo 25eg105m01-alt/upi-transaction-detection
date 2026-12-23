@@ -1,0 +1,164 @@
+Act as an expert Python developer, AI/ML engineer, and full-stack developer.
+
+I want you to develop a complete working project titled:
+
+# AI-POWERED FRAUD DETECTION SYSTEM FOR UPI TRANSACTIONS
+
+## 1. Project Objective
+Develop an AI-powered system that detects suspicious and fraudulent UPI transactions using Machine Learning and Python.
+
+The system should analyze transaction details, identify unusual transaction patterns, predict whether a transaction is legitimate or potentially fraudulent, and display the results through a user-friendly dashboard.
+
+## 2. Technology Requirements
+Use the following technologies:
+
+- Programming Language: Python
+- Frontend: HTML, CSS, JavaScript
+- Backend: Flask
+- Machine Learning: Scikit-learn
+- Data Processing: Pandas and NumPy
+- Data Visualization: Matplotlib, Seaborn and Plotly
+- Database: SQLite
+- Development Environment: Antigravity IDE
+
+## 3. Main Features
+
+1. User-friendly home page.
+2. Transaction data upload using CSV files.
+3. Transaction details input form.
+4. AI-based fraud prediction.
+5. Classification of transactions as Legitimate or Suspicious.
+6. Fraud probability score.
+7. Transaction history.
+8. Interactive dashboard.
+9. Graphical representation of fraud statistics.
+10. Downloadable prediction reports.
+
+## 4. Machine Learning Implementation
+
+Build a Machine Learning model using a suitable classification algorithm.
+
+Consider:
+- Logistic Regression
+- Decision Tree
+- Random Forest
+
+Perform:
+- Data collection
+- Data cleaning
+- Data preprocessing
+- Exploratory Data Analysis
+- Feature engineering
+- Feature selection
+- Model training
+- Model testing
+- Model evaluation
+- Prediction
+
+Evaluate the model using accuracy, precision, recall, F1-score and confusion matrix.
+
+Use a publicly available or synthetic UPI transaction dataset. Clearly identify synthetic data and never present simulated results as real banking fraud statistics.
+
+## 5. Eight Development Sessions
+
+Organize the project into the following eight sessions:
+
+Session 1: Problem identification, project introduction, objectives and requirement analysis.
+
+Session 2: Dataset collection, data understanding and data preprocessing.
+
+Session 3: Exploratory Data Analysis (EDA) and data visualization.
+
+Session 4: Feature engineering and feature selection.
+
+Session 5: Machine Learning algorithm selection and model training.
+
+Session 6: Model testing, evaluation and performance improvement.
+
+Session 7: Flask backend development, frontend integration and database connectivity.
+
+Session 8: Final integration, testing, documentation and project presentation.
+
+Create a separate folder or documentation file for every session. Clearly explain what was implemented in each session.
+
+## 6. Dashboard Design
+
+Create a professional dashboard containing:
+
+- Total transactions analyzed
+- Legitimate transactions
+- Suspicious transactions
+- Fraud detection percentage
+- Transaction amount analysis
+- Fraud distribution charts
+- Recent transaction history
+- Model performance metrics
+
+Use a clean, modern and responsive design.
+
+## 7. Project Folder Structure
+
+Organize the project like this:
+
+upi_fraud_detection/
+- app.py
+- train_model.py
+- predict.py
+- requirements.txt
+- README.md
+- database.db
+- dataset/
+- models/
+- templates/
+- static/
+  - css/
+  - js/
+- sessions/
+  - session1/
+  - session2/
+  - session3/
+  - session4/
+  - session5/
+  - session6/
+  - session7/
+  - session8/
+
+## 8. Important Development Instructions
+
+- Use Python for all backend and machine learning operations.
+- Write simple, readable and well-commented code.
+- Avoid unnecessary complexity.
+- Make sure all modules work together.
+- Do not create dummy buttons or non-functional features.
+- Handle invalid inputs and missing data.
+- Never claim that the system connects to actual UPI banking networks.
+- Use simulated or public datasets for demonstrations.
+- Include appropriate privacy and security measures.
+- Test the application and fix errors before completion.
+
+## 9. Final Expected Output
+
+At the end, provide:
+
+1. Complete working Python project.
+2. All required source code files.
+3. Trained Machine Learning model.
+4. Functional Flask web application.
+5. Interactive fraud detection dashboard.
+6. Dataset and preprocessing pipeline.
+7. Model evaluation results.
+8. Documentation for all eight sessions.
+9. Instructions to install dependencies and run the project.
+10. Screenshots of the completed application.
+
+IMPORTANT:
+
+Develop the project step by step, following all eight sessions in order. First create the project structure, then implement each session, test the code, and proceed to the next session.
+
+Do not stop after generating the folder structure. Build the actual working application and verify its functionality.
+
+Explain the implementation in simple language so that a B.Tech student can understand it, demonstrate it, and explain it to faculty members.
+
+web page link:
+https://0f04fcc4e1264d.app.lhr.life/
+
